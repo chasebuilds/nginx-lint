@@ -1,0 +1,27 @@
+# caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# outputs
+out/
+reports/
+*.sarif
+
+# notes
+HANDOFF.md
+task_plan.md
+findings.md
+progress.md
+
+# never commit a real host's config
+/etc/
+nginx.conf.real
+.env
