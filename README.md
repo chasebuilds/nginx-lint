@@ -197,6 +197,11 @@ python -m pytest
 
 CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14.
 
+## Related projects
+
+- [tls-lint](https://github.com/chasebuilds/tls-lint): TLS configuration linter
+- [csp-lab](https://github.com/chasebuilds/csp-lab): Content Security Policy analyzer
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
